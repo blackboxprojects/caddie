@@ -59,7 +59,7 @@ Click a feature to see what it does.
 <summary><b>Screenshot</b> · capture, annotate, pin</summary>
 <br>
 <img src="docs/screenshot.png" width="620" alt="Caddie's screenshot editor with its annotation tools down the side and colours, Save and Copy along the bottom">
-<ul><li>Shortcuts for an area, a window or the screen under the pointer, plus scrolling captures of long pages.</li><li>An editor for arrows, text, highlights, numbered steps and blur.</li><li>Pin a shot so it floats over your other windows, or copy and drag it anywhere.</li></ul>
+<ul><li>Shortcuts for an area, a window or the screen under the pointer, plus scrolling captures of long pages.</li><li>An editor for arrows, text, highlights, numbered steps and blur.</li><li>Pin a shot so it floats over your other windows, or copy and drag it anywhere.</li><li>Copy the text, a QR code or a barcode from any part of the screen, or pick a colour with a magnifier.</li></ul>
 </details>
 <details>
 <summary><b>World Clock</b> · every city side by side</summary>
@@ -88,7 +88,7 @@ Click a feature to see what it does.
 <details>
 <summary><b>Keep Awake</b> · stop your Mac going to sleep</summary>
 <br>
-<ul><li>Keeps your Mac awake until you turn it off, or for a set time from 15 minutes to 8 hours, from Caddie's menu bar icon, a shortcut, or a button in Dynamic Island.</li><li>Can let the display turn off while the Mac keeps working, and turns itself off when the battery gets low. Closing a MacBook's lid still puts it to sleep.</li></ul>
+<ul><li>Keeps your Mac awake until you turn it off, for any length of time, until a time of day, or while an app is open, from Caddie's menu bar icon, its own optional icon, a shortcut, or a button in Dynamic Island.</li><li>Can turn on by itself while chosen apps are open, or while a MacBook is plugged in or connected to a display.</li><li>Can let the display turn off while the Mac keeps working, and turns itself off when the battery gets low. Closing a MacBook's lid still puts it to sleep.</li></ul>
 </details>
 
 ### Productivity
