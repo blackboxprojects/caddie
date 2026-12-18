@@ -167,6 +167,18 @@ Click a feature to see what it does.
 2. Drag **Caddie** onto the **Applications** shortcut, then open it from Applications. Caddie appears in your menu bar and opens its Settings.
 3. **First launch:** Caddie isn't notarized by Apple, so macOS blocks it the first time. Click **Done**, then open **System Settings → Privacy & Security**, scroll to the message about Caddie, click **Open Anyway**, and confirm. You only do this once.
 
+### Install from Terminal
+
+Prefer one command? Paste this into Terminal. It downloads the latest Caddie, copies it to Applications and opens it. macOS doesn't quarantine files downloaded with `curl`, so the first-launch block in step 3 doesn't appear.
+
+```bash
+curl -L https://github.com/blackboxprojects/caddie/releases/latest/download/Caddie.dmg -o /tmp/Caddie.dmg \
+  && hdiutil attach /tmp/Caddie.dmg -nobrowse -quiet -mountpoint /tmp/caddie-dmg \
+  && ditto /tmp/caddie-dmg/Caddie.app /Applications/Caddie.app \
+  && hdiutil detach /tmp/caddie-dmg -quiet \
+  && open /Applications/Caddie.app
+```
+
 Turn on the features you want in Settings. If a feature needs a permission, such as Accessibility or Screen Recording, Caddie says which one and has a button to allow it.
 
 ## Updates
